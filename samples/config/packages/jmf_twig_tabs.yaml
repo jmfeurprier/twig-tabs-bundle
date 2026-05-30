@@ -1,0 +1,7 @@
+jmf_twig_tabs:
+
+    # Optional prefix before the "tabs" and "tab" function names.
+    #prefix: ''
+
+    # Twig template used as the rendering entry point.
+    #template_path: '@JmfTwigTabs/bootstrap/tabs.html.twig'

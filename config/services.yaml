@@ -1,0 +1,14 @@
+services:
+
+    _defaults:
+        autoconfigure: true
+        autowire:      true
+
+    Jmf\TemplateRendering\TemplateRendererInterface:
+        class: Jmf\TemplateRendering\TemplateRenderer
+
+    Jmf\Twig\Extension\Tabs\TabsExtension:
+        arguments:
+            $filesystemLoader: '@twig.loader.filesystem'
+            $templatePath:     '%jmf_twig_tabs.template_path%'
+            $prefix:           '%jmf_twig_tabs.prefix%'
